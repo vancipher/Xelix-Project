@@ -20,10 +20,11 @@
 
 .auth-brand {
   display: flex;
-  align-items: baseline;
+  flex-direction: column;
+  align-items: center;
   justify-content: center;
   margin-bottom: 24px;
-  gap: 0;
+  gap: 8px;
   direction: ltr;
 }
 
